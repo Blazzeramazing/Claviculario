@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "A01",
+    "cabinet": "A",
+    "number": "01",
+    "label": "PORTÃO P-01",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A02",
+    "cabinet": "A",
+    "number": "02",
+    "label": "PORTÃO P-02",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A03",
+    "cabinet": "A",
+    "number": "03",
+    "label": "PORTÃO P-03",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A04",
+    "cabinet": "A",
+    "number": "04",
+    "label": "PORTÃO P-04",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A05",
+    "cabinet": "A",
+    "number": "05",
+    "label": "PORTÃO P-05 DOCA 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A06",
+    "cabinet": "A",
+    "number": "06",
+    "label": "PORTÃO P-06",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A07",
+    "cabinet": "A",
+    "number": "07",
+    "label": "PORTÃO P-07 BUSER",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A08",
+    "cabinet": "A",
+    "number": "08",
+    "label": "PORTÃO P-08",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A09",
+    "cabinet": "A",
+    "number": "09",
+    "label": "PORTÃO P-09",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A10",
+    "cabinet": "A",
+    "number": "10",
+    "label": "PORTÃO P-10",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A11",
+    "cabinet": "A",
+    "number": "11",
+    "label": "PORTÃO P-11",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A12",
+    "cabinet": "A",
+    "number": "12",
+    "label": "PORTÃO P-12",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A13",
+    "cabinet": "A",
+    "number": "13",
+    "label": "PORTÃO P-13",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A14",
+    "cabinet": "A",
+    "number": "14",
+    "label": "PORTÃO P-14",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A15",
+    "cabinet": "A",
+    "number": "15",
+    "label": "PORTÃO P-15",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A16",
+    "cabinet": "A",
+    "number": "16",
+    "label": "PORTÃO P-16",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A17",
+    "cabinet": "A",
+    "number": "17",
+    "label": "PORTÃO P-17 DOCA 2 + MOTOR",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A18",
+    "cabinet": "A",
+    "number": "18",
+    "label": "PORTÃO P-18",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A19",
+    "cabinet": "A",
+    "number": "19",
+    "label": "PORTÃO P-19",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A20",
+    "cabinet": "A",
+    "number": "20",
+    "label": "PORTÃO P-20",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A21",
+    "cabinet": "A",
+    "number": "21",
+    "label": "PORTÃO P-21",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A22",
+    "cabinet": "A",
+    "number": "22",
+    "label": "AQUARIO A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A23",
+    "cabinet": "A",
+    "number": "23",
+    "label": "AQUARIO B",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A24",
+    "cabinet": "A",
+    "number": "24",
+    "label": "AQUARIO C",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A25",
+    "cabinet": "A",
+    "number": "25",
+    "label": "AQUARIO D",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A26",
+    "cabinet": "A",
+    "number": "26",
+    "label": "ADMINISTRAÇÃO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A27",
+    "cabinet": "A",
+    "number": "27",
+    "label": "CCO JARDIM NORTE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A28",
+    "cabinet": "A",
+    "number": "28",
+    "label": "CFTV PARE BEM ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A29",
+    "cabinet": "A",
+    "number": "29",
+    "label": "BRIGADA BASE OPERACIONAL",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A30",
+    "cabinet": "A",
+    "number": "30",
+    "label": "BRIGADA DEPOSITO G1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A31",
+    "cabinet": "A",
+    "number": "31",
+    "label": "Chave A31 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A32",
+    "cabinet": "A",
+    "number": "32",
+    "label": "MANUTENÇÃO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A33",
+    "cabinet": "A",
+    "number": "33",
+    "label": "ALMOXARIFADO L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A34",
+    "cabinet": "A",
+    "number": "34",
+    "label": "ADM - PORTA PRINCIPAL",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A35",
+    "cabinet": "A",
+    "number": "35",
+    "label": "ADM - SALA REUNIÃO 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A36",
+    "cabinet": "A",
+    "number": "36",
+    "label": "ADM - SALA REUNIÃO 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A37",
+    "cabinet": "A",
+    "number": "37",
+    "label": "ADM - SALA REUNIÃO 4",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A38",
+    "cabinet": "A",
+    "number": "38",
+    "label": "ADM - SALA REUNIÃO 5",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A39",
+    "cabinet": "A",
+    "number": "39",
+    "label": "ADM - MEZANINO ARQUIVO 8",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A40",
+    "cabinet": "A",
+    "number": "40",
+    "label": "ADM - INFORMATICA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A41",
+    "cabinet": "A",
+    "number": "41",
+    "label": "ADM - SALA AR CONDICIONADO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A42",
+    "cabinet": "A",
+    "number": "42",
+    "label": "ADM - RECEPÇÃO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A43",
+    "cabinet": "A",
+    "number": "43",
+    "label": "ADM - ARQUIVO G1 - ANEXO BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A44",
+    "cabinet": "A",
+    "number": "44",
+    "label": "PORTÃO RAMPA DO MADERO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A45",
+    "cabinet": "A",
+    "number": "45",
+    "label": "CÓPIA PORTÕES DA HAVAN",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A46",
+    "cabinet": "A",
+    "number": "46",
+    "label": "PORTÃO POSTO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A47",
+    "cabinet": "A",
+    "number": "47",
+    "label": "PORTÃO ESCADA DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A48",
+    "cabinet": "A",
+    "number": "48",
+    "label": "SAIDA EMERGENCIA DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A49",
+    "cabinet": "A",
+    "number": "49",
+    "label": "Chave A49 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A50",
+    "cabinet": "A",
+    "number": "50",
+    "label": "TORNEIRA MADEIRO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A51",
+    "cabinet": "A",
+    "number": "51",
+    "label": "TESOURARIA PORTA EXTERNA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A52",
+    "cabinet": "A",
+    "number": "52",
+    "label": "TESOURARIA PORTA INTERNA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A53",
+    "cabinet": "A",
+    "number": "53",
+    "label": "DEPÓSITO MANUTENÇÃO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A54",
+    "cabinet": "A",
+    "number": "54",
+    "label": "LIXO ÚMIDO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A55",
+    "cabinet": "A",
+    "number": "55",
+    "label": "ADM GAVETA COORDENAÇÃO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A56",
+    "cabinet": "A",
+    "number": "56",
+    "label": "SISTEMA DE SOM ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A57",
+    "cabinet": "A",
+    "number": "57",
+    "label": "PORTÃO ACESSO COBASI / CABO FRIO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A58",
+    "cabinet": "A",
+    "number": "58",
+    "label": "SALA G1 SEGURANÇA ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A59",
+    "cabinet": "A",
+    "number": "59",
+    "label": "TV MARKETING PP",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A60",
+    "cabinet": "A",
+    "number": "60",
+    "label": "MOTOR PORTÃO P7",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A61",
+    "cabinet": "A",
+    "number": "61",
+    "label": "DML L2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A62",
+    "cabinet": "A",
+    "number": "62",
+    "label": "BASE FUNCIONAL - BRASANITAS ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A63",
+    "cabinet": "A",
+    "number": "63",
+    "label": "VGA'S MESTRA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A64",
+    "cabinet": "A",
+    "number": "64",
+    "label": "Chave A64 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A65",
+    "cabinet": "A",
+    "number": "65",
+    "label": "RELÓGIO DE PONTO ADM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A66",
+    "cabinet": "A",
+    "number": "66",
+    "label": "Chave A66 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A67",
+    "cabinet": "A",
+    "number": "67",
+    "label": "Chave A67 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A68",
+    "cabinet": "A",
+    "number": "68",
+    "label": "Chave A68 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A69",
+    "cabinet": "A",
+    "number": "69",
+    "label": "Chave A69 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A70",
+    "cabinet": "A",
+    "number": "70",
+    "label": "Chave A70 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A71",
+    "cabinet": "A",
+    "number": "71",
+    "label": "Chave A71 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A72",
+    "cabinet": "A",
+    "number": "72",
+    "label": "Chave A72 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A73",
+    "cabinet": "A",
+    "number": "73",
+    "label": "Chave A73 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A74",
+    "cabinet": "A",
+    "number": "74",
+    "label": "Chave A74 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A75",
+    "cabinet": "A",
+    "number": "75",
+    "label": "Chave A75 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A76",
+    "cabinet": "A",
+    "number": "76",
+    "label": "CHAVE MOTO RONDA - PARE BEM ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A77",
+    "cabinet": "A",
+    "number": "77",
+    "label": "Chave A77 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A78",
+    "cabinet": "A",
+    "number": "78",
+    "label": "Chave A78 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A79",
+    "cabinet": "A",
+    "number": "79",
+    "label": "Chave A79 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A80",
+    "cabinet": "A",
+    "number": "80",
+    "label": "Chave A80 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A81",
+    "cabinet": "A",
+    "number": "81",
+    "label": "Chave A81 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A82",
+    "cabinet": "A",
+    "number": "82",
+    "label": "Chave A82 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A83",
+    "cabinet": "A",
+    "number": "83",
+    "label": "Chave A83 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A84",
+    "cabinet": "A",
+    "number": "84",
+    "label": "Chave A84 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A85",
+    "cabinet": "A",
+    "number": "85",
+    "label": "Chave A85 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A86",
+    "cabinet": "A",
+    "number": "86",
+    "label": "CÓPIA AQUÁRIO ACESSO B",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A87",
+    "cabinet": "A",
+    "number": "87",
+    "label": "SAIDA VEICULOS BH - 2ª VIA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A88",
+    "cabinet": "A",
+    "number": "88",
+    "label": "ENTRADA VEICULOS BH - 2ª VIA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A89",
+    "cabinet": "A",
+    "number": "89",
+    "label": "Chave A89 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A90",
+    "cabinet": "A",
+    "number": "90",
+    "label": "Chave A90 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A91",
+    "cabinet": "A",
+    "number": "91",
+    "label": "L5 - DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A92",
+    "cabinet": "A",
+    "number": "92",
+    "label": "BRIGADA - 2ª VIA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A93",
+    "cabinet": "A",
+    "number": "93",
+    "label": "VGA'S RESERVA ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A94",
+    "cabinet": "A",
+    "number": "94",
+    "label": "Chave A94 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A95",
+    "cabinet": "A",
+    "number": "95",
+    "label": "Chave A95 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A96",
+    "cabinet": "A",
+    "number": "96",
+    "label": "Chave A96 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A97",
+    "cabinet": "A",
+    "number": "97",
+    "label": "Chave A97 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A98",
+    "cabinet": "A",
+    "number": "98",
+    "label": "PORTÃO DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A99",
+    "cabinet": "A",
+    "number": "99",
+    "label": "Chave A99 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "A100",
+    "cabinet": "A",
+    "number": "100",
+    "label": "Chave A100 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B01",
+    "cabinet": "B",
+    "number": "01",
+    "label": "ELEVEDORES",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B02",
+    "cabinet": "B",
+    "number": "02",
+    "label": "ESCADA ROLANTE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B03",
+    "cabinet": "B",
+    "number": "03",
+    "label": "ESCADA ROLANTE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B04",
+    "cabinet": "B",
+    "number": "04",
+    "label": "ESCADA ROLANTE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B05",
+    "cabinet": "B",
+    "number": "05",
+    "label": "ESCADA ROLANTE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B06",
+    "cabinet": "B",
+    "number": "06",
+    "label": "ESCADA ROLANTE BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B07",
+    "cabinet": "B",
+    "number": "07",
+    "label": "BANHEIROS CHAVE MESTRA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B08",
+    "cabinet": "B",
+    "number": "08",
+    "label": "BANHEIRO EXCLUSIVO MASCULINO L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B09",
+    "cabinet": "B",
+    "number": "09",
+    "label": "BANHEIRO EXCLUSIVO FEMININO L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B10",
+    "cabinet": "B",
+    "number": "10",
+    "label": "BANHEIRO FAMILIA L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B11",
+    "cabinet": "B",
+    "number": "11",
+    "label": "FRALDARIO L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B12",
+    "cabinet": "B",
+    "number": "12",
+    "label": "BANHEIRO FAMILIA L2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B13",
+    "cabinet": "B",
+    "number": "13",
+    "label": "FRALDARIO L2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B14",
+    "cabinet": "B",
+    "number": "14",
+    "label": "LAVABO DOCA 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B15",
+    "cabinet": "B",
+    "number": "15",
+    "label": "LAVABO DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B16",
+    "cabinet": "B",
+    "number": "16",
+    "label": "VESTIARIO MASCULINO DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B17",
+    "cabinet": "B",
+    "number": "17",
+    "label": "VESTIARIO FEMININO DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B18",
+    "cabinet": "B",
+    "number": "18",
+    "label": "AREA TECNICA MR TUGGAS / SARTONI",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B19",
+    "cabinet": "B",
+    "number": "19",
+    "label": "CINEMA GT/L1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B20",
+    "cabinet": "B",
+    "number": "20",
+    "label": "Chave B20 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B21",
+    "cabinet": "B",
+    "number": "21",
+    "label": "L5 DOCA 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B22",
+    "cabinet": "B",
+    "number": "22",
+    "label": "L5 DOCA 2 GRADE ELEVADOR",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B23",
+    "cabinet": "B",
+    "number": "23",
+    "label": "Chave B23 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B24",
+    "cabinet": "B",
+    "number": "24",
+    "label": "MEZANINO RENNER",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B25",
+    "cabinet": "B",
+    "number": "25",
+    "label": "PORTA DE EMERGENCIA G1A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B26",
+    "cabinet": "B",
+    "number": "26",
+    "label": "PORTA EMERGENCIA DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B27",
+    "cabinet": "B",
+    "number": "27",
+    "label": "CANCELAS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B28",
+    "cabinet": "B",
+    "number": "28",
+    "label": "PORTAS DE ROLAGEM CHAVE MESTRA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B29",
+    "cabinet": "B",
+    "number": "29",
+    "label": "ESCADA SEGURANÇA / CCO PERDEU",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B30",
+    "cabinet": "B",
+    "number": "30",
+    "label": "QMC CHAVE MEZANINO + RACK",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B31",
+    "cabinet": "B",
+    "number": "31",
+    "label": "AUTOMAÇÃO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B32",
+    "cabinet": "B",
+    "number": "32",
+    "label": "CHAVE MESTRA GRADES A B C ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B33",
+    "cabinet": "B",
+    "number": "33",
+    "label": "CHAVE MESTRA GRADES A B C",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B34",
+    "cabinet": "B",
+    "number": "34",
+    "label": "TOTEM PP E PE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B35",
+    "cabinet": "B",
+    "number": "35",
+    "label": "CLINICA SER M1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B36",
+    "cabinet": "B",
+    "number": "36",
+    "label": "CAPA GUICHE HAVAN",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B37",
+    "cabinet": "B",
+    "number": "37",
+    "label": "CAPA GUICHE BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B38",
+    "cabinet": "B",
+    "number": "38",
+    "label": "DEPOSITO QMC DOCA 1 MANUTENÇÃO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B39",
+    "cabinet": "B",
+    "number": "39",
+    "label": "HARCKER QMC",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B40",
+    "cabinet": "B",
+    "number": "40",
+    "label": "HARCKER GEAL ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B41",
+    "cabinet": "B",
+    "number": "41",
+    "label": "PORTA ADUELA BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B42",
+    "cabinet": "B",
+    "number": "42",
+    "label": "Chave B42 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B43",
+    "cabinet": "B",
+    "number": "43",
+    "label": "DEPOSITO G1 AO LADO DO MEGA MATE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B44",
+    "cabinet": "B",
+    "number": "44",
+    "label": "Chave B44 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B45",
+    "cabinet": "B",
+    "number": "45",
+    "label": "CABINE PRIMARIA L3 DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B46",
+    "cabinet": "B",
+    "number": "46",
+    "label": "Chave B46 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B47",
+    "cabinet": "B",
+    "number": "47",
+    "label": "JARDINAGEM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B48",
+    "cabinet": "B",
+    "number": "48",
+    "label": "Chave B48 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B49",
+    "cabinet": "B",
+    "number": "49",
+    "label": "Chave B49 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B50",
+    "cabinet": "B",
+    "number": "50",
+    "label": "SALA PE GAS / ANTIGO MADEIRO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B51",
+    "cabinet": "B",
+    "number": "51",
+    "label": "CASA DE MAQUINAS ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B52",
+    "cabinet": "B",
+    "number": "52",
+    "label": "SUBESTAÇÕES CHAVE MESTRA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B53",
+    "cabinet": "B",
+    "number": "53",
+    "label": "CASA DE MAQUINAS ELEVADORES",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B54",
+    "cabinet": "B",
+    "number": "54",
+    "label": "DEPOSITO DOCA 1 ESCADA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B55",
+    "cabinet": "B",
+    "number": "55",
+    "label": "CASA DE BOMBAS 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B56",
+    "cabinet": "B",
+    "number": "56",
+    "label": "TRANSFORMADORES SUB 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B57",
+    "cabinet": "B",
+    "number": "57",
+    "label": "GERADOR L5",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B58",
+    "cabinet": "B",
+    "number": "58",
+    "label": "SISTEMA DE GÁS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B59",
+    "cabinet": "B",
+    "number": "59",
+    "label": "DG G1 B COLUNA B6",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B60",
+    "cabinet": "B",
+    "number": "60",
+    "label": "CHILLER CAG",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B61",
+    "cabinet": "B",
+    "number": "61",
+    "label": "CASA DE MAQUINAS M2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B62",
+    "cabinet": "B",
+    "number": "62",
+    "label": "DG / L5",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B63",
+    "cabinet": "B",
+    "number": "63",
+    "label": "DEPOSITO L2 SALA DE DOCTUS ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B64",
+    "cabinet": "B",
+    "number": "64",
+    "label": "CASA DE MAQUINAS BRETAS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B65",
+    "cabinet": "B",
+    "number": "65",
+    "label": "SUBESTAÇÃO CAÇULA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B66",
+    "cabinet": "B",
+    "number": "66",
+    "label": "CASA DE BOMBAS PORTA EXTERNA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B67",
+    "cabinet": "B",
+    "number": "67",
+    "label": "HIDRÔMETRO DOCA 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B68",
+    "cabinet": "B",
+    "number": "68",
+    "label": "DEPOSITO M1 DOCA 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B69",
+    "cabinet": "B",
+    "number": "69",
+    "label": "CASA DE MAQUINAS 3",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B70",
+    "cabinet": "B",
+    "number": "70",
+    "label": "CAIXA DISTRIBUIÇÃO ENERGIA BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B71",
+    "cabinet": "B",
+    "number": "71",
+    "label": "RACKS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B72",
+    "cabinet": "B",
+    "number": "72",
+    "label": "Chave B72 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B73",
+    "cabinet": "B",
+    "number": "73",
+    "label": "Chave B73 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B74",
+    "cabinet": "B",
+    "number": "74",
+    "label": "Chave B74 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B75",
+    "cabinet": "B",
+    "number": "75",
+    "label": "PORTA EMERGENCIA DOCA 2",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B76",
+    "cabinet": "B",
+    "number": "76",
+    "label": "Chave B76 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B77",
+    "cabinet": "B",
+    "number": "77",
+    "label": "CADEADO GRADE BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B78",
+    "cabinet": "B",
+    "number": "78",
+    "label": "Chave B78 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B79",
+    "cabinet": "B",
+    "number": "79",
+    "label": "Chave B79 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B80",
+    "cabinet": "B",
+    "number": "80",
+    "label": "Chave B80 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B81",
+    "cabinet": "B",
+    "number": "81",
+    "label": "Chave B81 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B82",
+    "cabinet": "B",
+    "number": "82",
+    "label": "Chave B82 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B83",
+    "cabinet": "B",
+    "number": "83",
+    "label": "CASA DE MÁQUINAS AQUÁRIO D",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B84",
+    "cabinet": "B",
+    "number": "84",
+    "label": "Chave B84 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B85",
+    "cabinet": "B",
+    "number": "85",
+    "label": "Chave B85 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B86",
+    "cabinet": "B",
+    "number": "86",
+    "label": "ESCADAS ROLANTES RESERVAS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B87",
+    "cabinet": "B",
+    "number": "87",
+    "label": "Chave B87 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B88",
+    "cabinet": "B",
+    "number": "88",
+    "label": "Chave B88 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B89",
+    "cabinet": "B",
+    "number": "89",
+    "label": "GRADE CORREDOR BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B90",
+    "cabinet": "B",
+    "number": "90",
+    "label": "Chave B90 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B91",
+    "cabinet": "B",
+    "number": "91",
+    "label": "LAVABO DOCA 1 / 2ª VIA DA B14",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B92",
+    "cabinet": "B",
+    "number": "92",
+    "label": "Chave B92 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B93",
+    "cabinet": "B",
+    "number": "93",
+    "label": "CADEADO GRADE BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B94",
+    "cabinet": "B",
+    "number": "94",
+    "label": "CÓPIA B25 PORTA G1 A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B95",
+    "cabinet": "B",
+    "number": "95",
+    "label": "Chave B95 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B96",
+    "cabinet": "B",
+    "number": "96",
+    "label": "BANHEIRO MASCUINO L2 EXCLUSIVO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B97",
+    "cabinet": "B",
+    "number": "97",
+    "label": "CAIXA ELETRICA GASTÃO 1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B98",
+    "cabinet": "B",
+    "number": "98",
+    "label": "BOMBA D'ÁGUA HENRIQUE BURNIER",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B99",
+    "cabinet": "B",
+    "number": "99",
+    "label": "BANHEIRO FEMININO L2 EXCLUSIVO ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "B100",
+    "cabinet": "B",
+    "number": "100",
+    "label": "Chave B100 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C01",
+    "cabinet": "C",
+    "number": "01",
+    "label": "SALA JARDINAGEM G1",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C02",
+    "cabinet": "C",
+    "number": "02",
+    "label": "LOJA DO JOTINHA 2046",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C03",
+    "cabinet": "C",
+    "number": "03",
+    "label": "LOJA 107 IMPLATE RIO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C04",
+    "cabinet": "C",
+    "number": "04",
+    "label": "ANTIGA VAAPTY 109",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C05",
+    "cabinet": "C",
+    "number": "05",
+    "label": "LOJA 111",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C06",
+    "cabinet": "C",
+    "number": "06",
+    "label": "108 - 205A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C07",
+    "cabinet": "C",
+    "number": "07",
+    "label": "ANTIGA REMAX TAPUME",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C08",
+    "cabinet": "C",
+    "number": "08",
+    "label": "DEPOSITO 01",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C09",
+    "cabinet": "C",
+    "number": "09",
+    "label": "DEPOSITO 105",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C10",
+    "cabinet": "C",
+    "number": "10",
+    "label": "LOJA 1009/1010",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C11",
+    "cabinet": "C",
+    "number": "11",
+    "label": "LOJA 102, 103, 104",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C12",
+    "cabinet": "C",
+    "number": "12",
+    "label": "ANTIGA W.UNION 1008",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C13",
+    "cabinet": "C",
+    "number": "13",
+    "label": "LOUDRAMAT 1007",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C14",
+    "cabinet": "C",
+    "number": "14",
+    "label": "LOJA 1005/1006",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C15",
+    "cabinet": "C",
+    "number": "15",
+    "label": "LOJA 1025",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C16",
+    "cabinet": "C",
+    "number": "16",
+    "label": "LOJA 110",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C17",
+    "cabinet": "C",
+    "number": "17",
+    "label": "LOJA 1034",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C18",
+    "cabinet": "C",
+    "number": "18",
+    "label": "LOJA 1034A SALA DE MEIOS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C19",
+    "cabinet": "C",
+    "number": "19",
+    "label": "Chave C19 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C20",
+    "cabinet": "C",
+    "number": "20",
+    "label": "LOJA 1020",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C21",
+    "cabinet": "C",
+    "number": "21",
+    "label": "LOJA 1071",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C22",
+    "cabinet": "C",
+    "number": "22",
+    "label": "ANTIGA KAYAWÊ 1028/1029",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C23",
+    "cabinet": "C",
+    "number": "23",
+    "label": "Chave C23 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C24",
+    "cabinet": "C",
+    "number": "24",
+    "label": "Chave C24 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C25",
+    "cabinet": "C",
+    "number": "25",
+    "label": "Chave C25 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C26",
+    "cabinet": "C",
+    "number": "26",
+    "label": "LOJA 1083",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C27",
+    "cabinet": "C",
+    "number": "27",
+    "label": "LOJA 1084/1085",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C28",
+    "cabinet": "C",
+    "number": "28",
+    "label": "Chave C28 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C29",
+    "cabinet": "C",
+    "number": "29",
+    "label": "Chave C29 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C30",
+    "cabinet": "C",
+    "number": "30",
+    "label": "ANTIGA TNG 2041/2042",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C31",
+    "cabinet": "C",
+    "number": "31",
+    "label": "Chave C31 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C32",
+    "cabinet": "C",
+    "number": "32",
+    "label": "2000A ANTIGA APOGEU",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C33",
+    "cabinet": "C",
+    "number": "33",
+    "label": "LOJA NOVA AO LADO DA NOVA ACADEMIA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C34",
+    "cabinet": "C",
+    "number": "34",
+    "label": "Chave C34 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C35",
+    "cabinet": "C",
+    "number": "35",
+    "label": "LOJA 1101",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C36",
+    "cabinet": "C",
+    "number": "36",
+    "label": "Chave C36 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C37",
+    "cabinet": "C",
+    "number": "37",
+    "label": "LOJA 1082",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C38",
+    "cabinet": "C",
+    "number": "38",
+    "label": "LOJA 1082A ANTIGA VALISERE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C39",
+    "cabinet": "C",
+    "number": "39",
+    "label": "Chave C39 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C40",
+    "cabinet": "C",
+    "number": "40",
+    "label": "2004A ANTIGA ACADEMIA / ESPAÇO DE EVENTOS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C41",
+    "cabinet": "C",
+    "number": "41",
+    "label": "Chave C41 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C42",
+    "cabinet": "C",
+    "number": "42",
+    "label": "LOJA 2047/2048 ANTIGA ANJOS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C43",
+    "cabinet": "C",
+    "number": "43",
+    "label": "DEPOSITO 106",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C44",
+    "cabinet": "C",
+    "number": "44",
+    "label": "Chave C44 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C45",
+    "cabinet": "C",
+    "number": "45",
+    "label": "SUP. BH CONTROLES PORTA DE ROLAGEM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C46",
+    "cabinet": "C",
+    "number": "46",
+    "label": "Chave C46 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C47",
+    "cabinet": "C",
+    "number": "47",
+    "label": "LOJA 1068 ANTIGA AREZO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C48",
+    "cabinet": "C",
+    "number": "48",
+    "label": "LOJA 1052 ANTIGA OFICINA DO TERNO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C49",
+    "cabinet": "C",
+    "number": "49",
+    "label": "Chave C49 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C50",
+    "cabinet": "C",
+    "number": "50",
+    "label": "LOJA 2044/2045 ANTIGA NORTE SHOES",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C51",
+    "cabinet": "C",
+    "number": "51",
+    "label": "LOJA 2000B",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C52",
+    "cabinet": "C",
+    "number": "52",
+    "label": "Chave C52 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C53",
+    "cabinet": "C",
+    "number": "53",
+    "label": "LOJA 2002",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C54",
+    "cabinet": "C",
+    "number": "54",
+    "label": "LOJA 2004B ",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C55",
+    "cabinet": "C",
+    "number": "55",
+    "label": "LOJA 2005A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C56",
+    "cabinet": "C",
+    "number": "56",
+    "label": "Chave C56 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C57",
+    "cabinet": "C",
+    "number": "57",
+    "label": "LOJA 2008",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C58",
+    "cabinet": "C",
+    "number": "58",
+    "label": "Chave C58 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C59",
+    "cabinet": "C",
+    "number": "59",
+    "label": "LOJA 2009 SONHO DOS PÉS",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C60",
+    "cabinet": "C",
+    "number": "60",
+    "label": "LOJA 1027 ANTIGA ROSA MAKE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C61",
+    "cabinet": "C",
+    "number": "61",
+    "label": "Chave C61 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C62",
+    "cabinet": "C",
+    "number": "62",
+    "label": "Chave C62 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C63",
+    "cabinet": "C",
+    "number": "63",
+    "label": "LOJA 2059",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C64",
+    "cabinet": "C",
+    "number": "64",
+    "label": "LOJA 2051",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C65",
+    "cabinet": "C",
+    "number": "65",
+    "label": "LOJA1103 ANTIGA IMAGINARIUM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C66",
+    "cabinet": "C",
+    "number": "66",
+    "label": "Chave C66 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C67",
+    "cabinet": "C",
+    "number": "67",
+    "label": "1062, 1063 ANTIGA TORON",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C68",
+    "cabinet": "C",
+    "number": "68",
+    "label": "LOJA 2008 FUNDOS ANTIGA ELITE",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C69",
+    "cabinet": "C",
+    "number": "69",
+    "label": "LOJA 2053",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C70",
+    "cabinet": "C",
+    "number": "70",
+    "label": "LOJA 2054",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C71",
+    "cabinet": "C",
+    "number": "71",
+    "label": "LOJA 2052",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C72",
+    "cabinet": "C",
+    "number": "72",
+    "label": "LOJA 2049",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C73",
+    "cabinet": "C",
+    "number": "73",
+    "label": "Chave C73 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C74",
+    "cabinet": "C",
+    "number": "74",
+    "label": "LOJA 2027A",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C75",
+    "cabinet": "C",
+    "number": "75",
+    "label": "LOJA 2034",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C76",
+    "cabinet": "C",
+    "number": "76",
+    "label": "LOJA 2045/2046 ANTIGA DUOMO",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C77",
+    "cabinet": "C",
+    "number": "77",
+    "label": "Chave C77 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C78",
+    "cabinet": "C",
+    "number": "78",
+    "label": "Chave C78 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C79",
+    "cabinet": "C",
+    "number": "79",
+    "label": "Chave C79 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C80",
+    "cabinet": "C",
+    "number": "80",
+    "label": "LOJA 1034B HAVANNA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C81",
+    "cabinet": "C",
+    "number": "81",
+    "label": "Chave C81 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C82",
+    "cabinet": "C",
+    "number": "82",
+    "label": "Chave C82 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C83",
+    "cabinet": "C",
+    "number": "83",
+    "label": "Chave C83 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C84",
+    "cabinet": "C",
+    "number": "84",
+    "label": "Chave C84 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C85",
+    "cabinet": "C",
+    "number": "85",
+    "label": "LOJA 2013 ANTIGO POINT CARIOCA",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C86",
+    "cabinet": "C",
+    "number": "86",
+    "label": "LOJA 2052 SENHA: 146",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C87",
+    "cabinet": "C",
+    "number": "87",
+    "label": "Chave C87 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C88",
+    "cabinet": "C",
+    "number": "88",
+    "label": "Chave C88 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C89",
+    "cabinet": "C",
+    "number": "89",
+    "label": "Chave C89 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C90",
+    "cabinet": "C",
+    "number": "90",
+    "label": "LOJA 2058",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C91",
+    "cabinet": "C",
+    "number": "91",
+    "label": "LOJA 2028 ANTIGA XBLOOM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C92",
+    "cabinet": "C",
+    "number": "92",
+    "label": "Chave C92 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C93",
+    "cabinet": "C",
+    "number": "93",
+    "label": "LOJA 2067 ANTIGA UNKLE K SENHA: 147",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C94",
+    "cabinet": "C",
+    "number": "94",
+    "label": "Chave C94 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C95",
+    "cabinet": "C",
+    "number": "95",
+    "label": "Chave C95 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C96",
+    "cabinet": "C",
+    "number": "96",
+    "label": "Chave C96 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C97",
+    "cabinet": "C",
+    "number": "97",
+    "label": "Chave C97 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C98",
+    "cabinet": "C",
+    "number": "98",
+    "label": "LOJA 104 ANTIGA VACINA.COM",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C99",
+    "cabinet": "C",
+    "number": "99",
+    "label": "Chave C99 - Disponível",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  },
+  {
+    "id": "C100",
+    "cabinet": "C",
+    "number": "100",
+    "label": "PORTA ROLAGEM BH",
+    "status": "available",
+    "borrower": "",
+    "borrowedAt": null,
+    "history": []
+  }
+]
